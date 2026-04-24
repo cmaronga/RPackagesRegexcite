@@ -1,11 +1,15 @@
 Package: RPackagesRegexcite
-Title: What the Package Does (One Line, Title Case)
+Title: Nothing much, just trying to re-learn how to create packages in R
 Version: 0.0.0.9000
 Authors@R: 
-    person("First", "Last", , "first.last@example.com", role = c("aut", "cre"))
-Description: What the package does (one paragraph).
-License: `use_mit_license()`, `use_gpl3_license()` or friends to pick a
-    license
+    person("Christopher", "Maronga", , "marongachristopher@gmail.com", role = c("aut", "cre"))
+Description: This is a practice toy package for learning purposes. It might differ from what is available in the book.
+License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.3.3
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Imports: 
+    stringr
